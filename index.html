@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Docklands Contractor Accounting | London</title>
+    <meta name="description"
+        content="Straightforward accounting for London contractors and the self-employed. Clear fees, fast onboarding, and easy booking." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="nav">
+        <div class="container nav-inner">
+            <a class="brand" href="index.html">Docklands Contractor Accounting</a>
+            <nav class="links">
+                <a href="services.html">Services</a>
+                <a href="fees.html">Fees</a>
+                <a href="about.html">About</a>
+                <a class="btn primary" href="book.html">Book free call</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero grid grid-2">
+            <div>
+                <span class="badge">London-based • Contractors • Self-employed</span>
+                <h1>Accounting that’s simple, contractor-ready, and built for busy Londoners.</h1>
+                <p class="muted">Book a free 15-minute call. We’ll confirm what you need, what it costs, and the fastest
+                    way to stay compliant while keeping more of what you earn.</p>
+                <div class="stack">
+                    <a class="btn primary" href="book.html">Book free call</a>
+                    <a class="btn" href="fees.html">See fees</a>
+                    <a class="btn" href="#audit">Get a quick website audit</a>
+                </div>
+                <div class="section">
+                    <div class="grid">
+                        <div class="card">
+                            <h2>Who we help</h2>
+                            <ul>
+                                <li>Limited company contractors (incl. IR35 awareness)</li>
+                                <li>Sole traders & self-employed professionals</li>
+                                <li>CIS subcontractors</li>
+                                <li>Landlords & side-income</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="card">
+                <h2>Fast onboarding</h2>
+                <ol>
+                    <li>Book a call (15 mins)</li>
+                    <li>We confirm your setup + deadlines</li>
+                    <li>You’re onboarded within 48 hours</li>
+                </ol>
+                <p class="small">Demo site for portfolio use. Not a real firm.</p>
+            </aside>
+        </section>
+
+        <section class="section grid">
+            <div class="card">
+                <h2>What you get</h2>
+                <div class="grid grid-2">
+                    <ul>
+                        <li>Bookkeeping & reconciliation</li>
+                        <li>VAT (incl. MTD basics)</li>
+                        <li>Self Assessment</li>
+                        <li>Payroll (director + employees)</li>
+                    </ul>
+                    <ul>
+                        <li>Year-end accounts</li>
+                        <li>Corporation Tax</li>
+                        <li>Expense guidance</li>
+                        <li>Simple reporting</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>How we work</h2>
+                <div class="grid grid-2">
+                    <div>
+                        <h3>1) Quick call</h3>
+                        <p class="muted">We check your structure, deadlines, and the right package.</p>
+                    </div>
+                    <div>
+                        <h3>2) Setup</h3>
+                        <p class="muted">We collect essentials and connect your tools.</p>
+                    </div>
+                    <div>
+                        <h3>3) Monthly routine</h3>
+                        <p class="muted">You send docs. We handle compliance and keep things tidy.</p>
+                    </div>
+                    <div>
+                        <h3>4) No surprises</h3>
+                        <p class="muted">Clear fees, clear scope, and clear timelines.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="audit" class="section">
+            <div class="card">
+                <h2>Free 3-minute website audit (for London accountants)</h2>
+                <p class="muted">If your website isn’t turning visitors into booked calls, I’ll record a quick screen
+                    audit showing exactly what to fix.</p>
+
+                <!-- Netlify Form -->
+                <form name="audit-request" method="POST" data-netlify="true" action="/thanks.html">
+                    <input type="hidden" name="form-name" value="audit-request" />
+                    <label>Your name</label>
+                    <input name="name" required />
+
+                    <label>Firm name</label>
+                    <input name="firm" required />
+
+                    <label>Website URL</label>
+                    <input name="url" type="url" required placeholder="https://..." />
+
+                    <label>Email</label>
+                    <input name="email" type="email" required />
+
+                    <label>What’s your main goal?</label>
+                    <select name="goal" required>
+                        <option value="">Select one</option>
+                        <option>More booked consultations</option>
+                        <option>More enquiries</option>
+                        <option>Improve trust/credibility</option>
+                        <option>Clarify fees/services</option>
+                    </select>
+
+                    <label>Anything specific you want checked?</label>
+                    <textarea name="notes" rows="4"
+                        placeholder="Mobile layout, speed, booking flow, services page, fees clarity..."></textarea>
+
+                    <div class="stack" style="margin-top:12px;">
+                        <button class="btn primary" type="submit">Request audit</button>
+                        <a class="btn" href="book.html">Or book a call</a>
+                    </div>
+
+                    <p class="small">Demo site: form submits to Netlify. You’ll add automated follow-up next.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            © Docklands Contractor Accounting (Demo) • London • <a href="book.html">Book a call</a>
+        </div>
+    </footer>
+</body>
+
+</html>
